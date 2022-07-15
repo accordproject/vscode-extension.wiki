@@ -10,7 +10,7 @@
 
 
 ### Updates
-###### Date: July 14
+###### Date: July 15
 - Done with setting up project structure and basic webpack config to get started with.
 - Created a seperate webCommandHandlers module for the time being.
 - Started working on fixing ``fs.readFileSync() not found`` error in showPreview command. Problem was detected with ``glob`` module which requires some research/digging-up before refactoring and should not be a major issue.
