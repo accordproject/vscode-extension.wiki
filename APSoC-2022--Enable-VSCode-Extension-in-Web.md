@@ -15,7 +15,13 @@
 - Created a seperate webCommandHandlers module for the time being.
 - Started working on fixing ``fs.readFileSync() not found`` error in showPreview command. Problem was detected with ``glob`` module which requires some research/digging-up before refactoring and should not be a major issue.
 
+###### Date: July 17
+- Replaced ``glob.Sync`` with ``vscode.workspace.findFiles``. Related docs can be found here [here](https://code.visualstudio.com/api/references/vscode-api#RelativePattern)
+- Tested showPreview in web mode. Works fine.
+- Next step: Refactor writing logic to file system in ``downloadModels`` command.
 
+#### Things to discuss in next meet
+- Use cases of all commands from command template with demo of ``showPreview``
 
 
 ### Current Status
