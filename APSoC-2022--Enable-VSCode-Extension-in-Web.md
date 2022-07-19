@@ -9,7 +9,7 @@
 
 ###### Date: July 15
 - Demo of showPreview was shown.
-- Discussion on refactoring file writing of modelsManager was discussed.
+- Refactoring file writing of modelsManager was discussed.
 
 
 ### Updates
