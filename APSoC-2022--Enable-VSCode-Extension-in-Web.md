@@ -7,6 +7,9 @@
 - Think about implementing an ``Open in VSCode`` feature into template studio as an optional goal
 - Research is required on the LSP part to better understand trade-offs
 
+###### Date: July 15
+- Demo of showPreview was shown.
+- Discussion on refactoring file writing of modelsManager was discussed.
 
 
 ### Updates
@@ -16,12 +19,13 @@
 - Started working on fixing ``fs.readFileSync() not found`` error in showPreview command. Problem was detected with ``glob`` module which requires some research/digging-up before refactoring and should not be a major issue.
 
 ###### Date: July 17
-- Replaced ``glob.Sync`` with ``vscode.workspace.findFiles``. Related docs can be found here [here](https://code.visualstudio.com/api/references/vscode-api#RelativePattern)
+- Replaced ``glob.Sync`` with ``vscode.workspace.findFiles``. Related docs can be found [here](https://code.visualstudio.com/api/references/vscode-api#RelativePattern)
 - Tested showPreview in web mode. Works fine.
 - Next step: Refactor writing logic to file system in ``downloadModels`` command.
 
-#### Things to discuss in next meet
-- Use cases of all commands from command template with demo of ``showPreview``
+###### Date: July 19
+- PR with webpack setup and showPreview function was made [here](https://github.com/accordproject/cicero-vscode-extension/pull/128).
+
 
 
 ### Current Status
