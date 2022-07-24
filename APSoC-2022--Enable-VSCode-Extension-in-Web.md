@@ -7,7 +7,7 @@
 - Think about implementing an ``Open in VSCode`` feature into template studio as an optional goal
 - Research is required on the LSP part to better understand trade-offs
 
-###### Date: July 15
+###### Date: July 18
 - Demo of showPreview was shown.
 - Refactoring file writing of modelsManager was discussed.
 
