@@ -11,6 +11,12 @@
 - Demo of showPreview was shown.
 - Refactoring file writing of modelsManager was discussed.
 
+###### Date: July 25
+- Dan suggested reusing the desktop extension's code as much as possible.
+- Discussed css modification that can be done to grammar template preview.
+- First PR to be possibly merged in the next week or so.
+- Code is to be cleaned up and features are to be tested in ``both`` web and desktop.
+
 
 ### Updates
 ###### Date: July 15
