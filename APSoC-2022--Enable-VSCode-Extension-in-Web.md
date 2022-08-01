@@ -37,8 +37,14 @@
 - Wrote a custom ``filewriter`` to enable file writing in web.
 - Enabled ``Download External Models`` and ``Export Class Diagram`` for a concerto file.
 
+###### Date: July 29
+- ``Export Cicero Archive`` and ``Parse Clause`` has been enabled.
+- Referred to template studio to compile ``cicero-core`` for web.
+
 ### Current Status
 - ShowPreview works in non-template directories where ``glob`` is not used to load stand-alone model files.
 - ``Download External Models`` and ``Export Class Diagram`` has been enabled. [Here](https://drive.google.com/file/d/1Ml7jcCBNizOhEd039YURmdfQhHFAoGJF/view?usp=sharing) is a demo.
+- ``Export Cicero Archive`` and ``Parse Clause`` has been enabled. [Here](https://drive.google.com/file/d/1suwdGFIrf0pOY7nSGhqzug6FPy7VazQd/view?usp=sharing) is a demo.
+
 
 
