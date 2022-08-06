@@ -55,7 +55,7 @@
 - ShowPreview works in non-template directories where ``glob`` is not used to load stand-alone model files.
 - ``Download External Models`` and ``Export Class Diagram`` has been enabled. [Here](https://drive.google.com/file/d/1Ml7jcCBNizOhEd039YURmdfQhHFAoGJF/view?usp=sharing) is a demo.
 - ``Export Cicero Archive`` and ``Parse Clause`` has been enabled. [Here](https://drive.google.com/file/d/1suwdGFIrf0pOY7nSGhqzug6FPy7VazQd/view?usp=sharing) is a demo.
-- Mid evaluation slides can be found here ``https://docs.google.com/presentation/d/1RW-sXhPNwwTPzahvDowwKr8fjfeTSi0mD6hd6JUzt34/edit?usp=sharing``
+- Mid evaluation slides can be found [here](https://docs.google.com/presentation/d/1RW-sXhPNwwTPzahvDowwKr8fjfeTSi0mD6hd6JUzt34/edit?usp=sharing)
 
 
 
