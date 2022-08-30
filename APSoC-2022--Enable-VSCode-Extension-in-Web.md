@@ -50,12 +50,43 @@
 ###### Date: Aug 3
 - Prepared slides and a demo video for ApSoC mid evaluation
 
+###### Date: Aug 8
+- The extension was pushed to the marketplace for public review
 
-### Current Status
-- ShowPreview works in non-template directories where ``glob`` is not used to load stand-alone model files.
-- ``Download External Models`` and ``Export Class Diagram`` has been enabled. [Here](https://drive.google.com/file/d/1Ml7jcCBNizOhEd039YURmdfQhHFAoGJF/view?usp=sharing) is a demo.
-- ``Export Cicero Archive`` and ``Parse Clause`` has been enabled. [Here](https://drive.google.com/file/d/1suwdGFIrf0pOY7nSGhqzug6FPy7VazQd/view?usp=sharing) is a demo.
-- Mid evaluation slides can be found [here](https://docs.google.com/presentation/d/1RW-sXhPNwwTPzahvDowwKr8fjfeTSi0mD6hd6JUzt34/edit?usp=sharing)
+###### Date: Aug 9
+- Possible fix was remedied through PR#130
+
+###### Date: Aug 11
+- The next iteration of extension published
+
+###### Date: Aug 12
+- The same error was observed loading model files now
+
+###### Date: Aug 15
+- Removed the usage of fspath to fix the bug in PR#132
+
+###### Date: Aug 15
+- Discussed with dan about how enabling the language server was something that was still a problem.
+- Tried checking TS extension for possible fixes.
+- It was decided to drop the idea of enable language server for web following what standard vscode extensions were doing.
+- Research was also done in the last week regarding possible ways to enable language server in web.
+
+###### Last Week:
+- Enabled Codegen in web after facing issues while incrementing concerto version in extension
+- Enabled Draft Clause feature 
+- Pushed changes to PR#136
+- Added "Open in VSCode" option in template library with MAtt's help.
+- Updated VSCODE README.md as documentation.
+- Pushed the same to the PR
+
+Currently working on my blog....
+
+
+
+
+
+
+
 
 
 
