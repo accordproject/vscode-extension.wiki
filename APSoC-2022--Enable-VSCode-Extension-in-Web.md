@@ -79,8 +79,8 @@
 - Updated VSCODE README.md as documentation.
 - Pushed the same to the PR
 
-Currently working on my blog....
-
+My blog can be found [here
+](https://accordproject.org/news/apsoc-2022-extension-for-vscode-on-the-web/)
 
 
 
